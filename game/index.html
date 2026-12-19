@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Vale — Ring Runner Flight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="menu">
+  <div class="panel">
+    <div class="kicker">AURORA VALE AIR CLUB</div>
+    <h1>RING RUNNER</h1>
+    <p class="tag">Take off from Vale Field, thread the glowing rings over lake,
+    farms and snow peaks, then bring her home and land on the runway.</p>
+    <div class="missions">
+      <button data-mission="0" class="mission picked"><b>1 · Ring Circuit</b>
+        <span>10 rings · calm morning · learn the valley</span></button>
+      <button data-mission="1" class="mission"><b>2 · Low Valley Dash</b>
+        <span>10 low rings · crosswind · tighter clock</span></button>
+      <button data-mission="2" class="mission"><b>3 · Sunset Sortie</b>
+        <span>10 rings at dusk · less fuel · land before dark</span></button>
+    </div>
+    <button id="fly">✈ &nbsp;START ENGINE — FLY</button>
+    <div class="keys">
+      <span><kbd>Shift</kbd>/<kbd>Ctrl</kbd> throttle</span>
+      <span><kbd>W</kbd><kbd>S</kbd> pitch</span>
+      <span><kbd>A</kbd><kbd>D</kbd> roll</span>
+      <span><kbd>Q</kbd>/<kbd>E</kbd> rudder</span>
+      <span><kbd>Mouse</kbd> steer</span>
+      <span><kbd>G</kbd> gear</span>
+      <span><kbd>F</kbd> flaps</span>
+      <span><kbd>C</kbd> cockpit</span>
+      <span><kbd>P</kbd> pause</span>
+      <span><kbd>M</kbd> sound</span>
+    </div>
+  </div>
+</div>
+<div id="banner"></div>
+<script src="world.js"></script>
+<script src="flight-model.js"></script>
+<script src="audio.js"></script>
+<script src="render3d.js"></script>
+<script src="hud.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
